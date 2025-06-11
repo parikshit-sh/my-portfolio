@@ -1,0 +1,23 @@
+
+@import "tailwindcss";
+
+/* Light mode by default */
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+/* System-based dark mode override */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+
+
+body{
+  
+  font-family: "Inter", sans-serif;
+}
