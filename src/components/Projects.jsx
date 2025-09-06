@@ -4,27 +4,27 @@ export default function Projects() {
       title: "Crypto Coin Tracker",
       url: "https://github.com/parikshit-sh/crypto-coin-tracker",
       description:
-        "Real-time dashboard for crypto tracking with filtering and charting.",
+        "Cryptocurrency tracker built using Next.js 14, Tailwind CSS, and the CoinGecko API. It provides real-time updates on cryptocurrency prices, market caps, and other essential metrics. With a minimal interface and responsive design, TokenStats offers a seamless experience for tracking and analyzing crypto assets. ",
       stack: "React · Chart.js · CoinGecko API",
     },
     {
       title: "Personal Blog",
       url: "https://parikshitblog.vercel.app/",
       description:
-        "Markdown-based blog for thoughts and code notes. SEO + dark mode support.",
+        "Markdown-based blog for thoughts on web development, programming, and tech trends. Built with Next.js, Astro, and TailwindCSS for a fast, responsive reading experience. Features clean design, dark mode, and easy navigation.",
       stack: "Next.js · MDX · TailwindCSS",
     },
     {
       title: "ArtDrop",
       url: "#",
       description:
-        "Daily Curated Art based on your mood & interests.",
+        "Daily Curated Art based on your mood & interests. Discover, collect, and share unique artworks from emerging artists around the world. Personalized recommendations and a vibrant community make ArtDrop your go-to platform for art exploration.",
       stack: "Next.js · TailwindCSS",
     },
   ];
 
   return (
-    <section className="py-12">
+    <section>
       <h2 className="text-md mb-6">
         Projects
       </h2>

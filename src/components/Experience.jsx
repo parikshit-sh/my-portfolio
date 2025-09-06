@@ -1,57 +1,61 @@
+import { ArrowUpRight } from "@deemlol/next-icons";
+
 export default function Experience() {
   const work = [
     {
-      title: "Freelance Front-End Developer",
-      company: "Self-Employed",
-      period: "2025",
-      description: `Worked with small businesses to design fast, responsive UIs and deliver clean code.`,
-      stack: "React • Next.js • TailwindCSS",
+      title: "Junior Frontend Developer",
+      company: "Pivetra",
+      period: "Sep 2024 - present",
+      description: `Promoted to full-time Junior Frontend Developer role. Building and maintaining responsive, accessible web applications. Leading code optimization initiatives and implementing best practices to improve site performance and user experience.`,
+      stack: "React • Redux • Next.js • Tailwind",
+      url: "https://pivetra.com/",
     },
     {
-      title: "ArtDrop",
-      company: "Side Project",
-      period: "2025",
-      description: `...`,
-      stack: "Next.js • ArtDB",
+      title: "Frontend Developer Intern",
+      company: "Pivetra",
+      period: "Jun - Aug 2024",
+      description: `Developed interactive web components and assisted with frontend feature implementation. Gained hands-on experience with modern React ecosystem and collaborative development workflows.`,
+      stack: "React • Redux • Next.js • Tailwind",
+      url: "https://pivetra.com/",
+    },
+    {
+      title: "Frontend Developer",
+      company: "Freelance",
+      period: "2023 - 2024",
+      description: `Collaborated with small businesses to design and develop fast, responsive user interfaces, delivering clean, maintainable code that met client specifications and business requirements.`,
+      stack: "React • ArtDB",
       url: "https://github.com/parikshit-sh/crypto-coin-tracker",
-    },
-    {
-      title: "Personal Blog",
-      company: "Side Project",
-      period: "2024",
-      description: `Markdown blog to write thoughts and code notes. SEO optimized with dark mode.`,
-      stack: "Next.js • MDX • TailwindCSS",
-      url: "https://parikshitblog.vercel.app/",
-    },
+    }
   ];
 
   return (
-    <section className="py-6">
+    <section className="py-10">
       <h2 className="text-md mb-6">Experience</h2>
       <div className="flex flex-col gap-8">
         {work.map(({ title, company, period, description, stack, url }) => (
-          <div key={title} className="flex flex-col">
-            <div className="flex justify-between items-start flex-wrap">
+          <div key={`${title}-${company}-${period}`} className="flex flex-col sm:grid sm:grid-cols-[120px_1fr] gap-2 sm:gap-6 sm:items-start">
+            <span className="text-sm opacity-60">{period}</span>
+            <div className="flex flex-col">
               <h3 className="text-sm font-medium">
                 {url ? (
                   <a
                     href={url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="hover:text-cyan-400 transition-colors"
+                    className="hover:underline transition-colors"
                   >
-                    {title}, <span className="opacity-70">{company}</span> ↗
+                    {title} – <span className="">{company}</span>{" "}
+                    <ArrowUpRight size={15} className="inline" />
                   </a>
                 ) : (
                   <>
-                    {title}, <span className="opacity-70">{company}</span>
+                    {title} – <span className="">{company}</span>
                   </>
                 )}
               </h3>
-              <span className="text-sm">{period}</span>
-             </div>
-            <p className="text-sm  mt-2 opacity-80 max-w-sm">{description}</p>
-            <p className="text-sm mt-1 opacity-60">{stack}</p>
+              <p className="text-sm mt-3 opacity-70 max-w-sm">{description}</p>
+              <p className="text-sm mt-3 opacity-60">{stack}</p>
+            </div>
           </div>
         ))}
       </div>

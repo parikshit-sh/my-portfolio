@@ -3,6 +3,7 @@ import Hero from '../components/Hero';
 import Header from "@/components/Header";
 import Experience from "@/components/Experience";
 import Footer from '@/components/Footer';
+import Stack from '@/components/Stack';
 
 
 
@@ -21,22 +22,17 @@ export default function Home() {
         <div className="w-full max-w-xl mx-auto select-none">
            <h1 className="mt-0 ">About</h1>
         {/* Paragraph */}
-        <p className="mt-6 text-sm
-        w-full sm:max-w-xl leading-relaxed select-text opacity-70 ">
-          I’m a front-end developer with hands-on experience building responsive,
-          accessible web apps using React.js, Next.js, and TailwindCSS. I focus on delivering
-          fast, intuitive user interfaces with clean code and scalable structure.
-
-          Over the past years, I’ve built personal and collaborative projects that improved
-          my skills in component-based development, state management, and performance tuning.
-          I’m comfortable working with REST APIs, modern JavaScript (ES6+), and Git workflows.
-
-          I’m looking for front-end roles where I can contribute to real products,
-          learn from strong teams, and grow into a better developer.
+        <p className="mt-1 text-sm
+        w-full sm:max-w-lg leading-relaxed select-text opacity-70 ">
+          I'm Parik. I enjoy building dynamic, user-friendly web applications with a focus on
+          clean, maintainable code. Through hands-on experience and continuous learning, I aim to create seamless digital experiences that
+          engage users and drive results.
         </p>
-          <Projects />
+         
         
           <Experience />
+           <Projects />
+           <Stack />
            <Footer />
         </div>
        
