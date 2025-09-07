@@ -3,7 +3,7 @@ import React from 'react'
 const Stack = () => {
   const technologies = [
     {
-     
+      id: 'frontend', // Added unique identifier
       items: [
         { name: "React", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" },
         { name: "Next.js", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" },
@@ -20,9 +20,11 @@ const Stack = () => {
     <section className="py-10">
       <h2 className="text-md mb-6">Tech Stack</h2>
       <div className="flex flex-col gap-6">
-        {technologies.map(({ items }) => (
-          <div className="flex flex-row sm:grid sm:grid-row-[120px_1fr] gap-2 sm:gap-6 sm:items-start">
-           
+        {technologies.map(({ id, items }) => (
+          <div 
+            key={id} 
+            className="flex flex-row sm:grid sm:grid-row-[120px_1fr] gap-2 sm:gap-6 sm:items-start"
+          >
             <div className="flex flex-wrap gap-4">
               {items.map((tech) => (
                 <div 

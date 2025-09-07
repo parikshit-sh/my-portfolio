@@ -31,7 +31,7 @@ const Hero = () => {
             </h1>
 
             <h2 className="text-sm sm:text-sm mt-1 opacity-80">
-              Front-End Developer <br/><span className="">Based in Singapore</span>
+              Front End Developer <br/><span className="">Based in Singapore</span>
             </h2>
             <Header />
           </div>

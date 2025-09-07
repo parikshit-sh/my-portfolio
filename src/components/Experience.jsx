@@ -5,7 +5,7 @@ export default function Experience() {
     {
       title: "Junior Frontend Developer",
       company: "Pivetra",
-      period: "Sep 2024 - present",
+      period: "2025 - Present",
       description: `Promoted to full-time Junior Frontend Developer role. Building and maintaining responsive, accessible web applications. Leading code optimization initiatives and implementing best practices to improve site performance and user experience.`,
       stack: "React • Redux • Next.js • Tailwind",
       url: "https://pivetra.com/",
@@ -13,7 +13,7 @@ export default function Experience() {
     {
       title: "Frontend Developer Intern",
       company: "Pivetra",
-      period: "Jun - Aug 2024",
+      period: "2024 - 2025",
       description: `Developed interactive web components and assisted with frontend feature implementation. Gained hands-on experience with modern React ecosystem and collaborative development workflows.`,
       stack: "React • Redux • Next.js • Tailwind",
       url: "https://pivetra.com/",
